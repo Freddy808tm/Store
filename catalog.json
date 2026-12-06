@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1796584671883,
+  "updated": 1796584715352,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -456,25 +456,6 @@
       "platforms": [
         "android"
       ]
-    },
-    {
-      "id": "915f5da3-9e6",
-      "name": "Seena",
-      "description": "",
-      "category": "cinema",
-      "source": "direct",
-      "urls": [
-        "https:\/\/seena.tv\/updates\/Seena-1.9.5.apk"
-      ],
-      "icons": [
-        "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/icons\/915f5da3-9e6.png?v=1794160126",
-        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2F915f5da3-9e6.png\/raw?ref=main&v=1794160126"
-      ],
-      "packageName": "com.seena.app",
-      "versionName": "1.9.5",
-      "versionCode": 1905,
-      "size": 83132127,
-      "added": 1793105826382
     },
     {
       "id": "0b607076-435",
