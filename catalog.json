@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1796592180793,
+  "updated": 1796592869701,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -553,6 +553,25 @@
       ],
       "packageName": "app.hiddify.com",
       "added": 1794905131492,
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "1ff22a5c-6c8",
+      "name": "keqdroid",
+      "description": "",
+      "category": "kvn",
+      "source": "github",
+      "repo": "https:\/\/github.com\/Lemonochka\/keqdroid",
+      "tests": "all",
+      "urls": [],
+      "icons": [
+        "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/icons\/1ff22a5c-6c8.png?v=1796592865",
+        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2F1ff22a5c-6c8.png\/raw?ref=main&v=1796592865"
+      ],
+      "packageName": "com.keqdroid.keqdroid",
+      "added": 1796592869701,
       "platforms": [
         "android"
       ]
