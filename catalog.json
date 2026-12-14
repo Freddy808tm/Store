@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1796829966872,
+  "updated": 1797245918720,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -575,6 +575,20 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "e2936cc1-5a9",
+      "name": "Futuba",
+      "description": "",
+      "category": "video",
+      "source": "github",
+      "repo": "https:\/\/github.com\/pnsrc\/futuba",
+      "urls": [],
+      "icons": [
+        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2Fe2936cc1-5a9.png\/raw?ref=main&v=1797245906"
+      ],
+      "packageName": "me.pnsrc.futuba",
+      "added": 1797245918720
     }
   ]
 }
