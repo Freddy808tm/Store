@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1797245918720,
+  "updated": 1797531566061,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -108,21 +108,6 @@
       "platforms": [
         "android"
       ]
-    },
-    {
-      "id": "95cfb298-44a",
-      "name": "TorrServe MatriX",
-      "description": "",
-      "category": "tools",
-      "source": "github",
-      "repo": "https:\/\/github.com\/YouROK\/TorrServe",
-      "urls": [],
-      "icons": [
-        "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/icons\/95cfb298-44a.png?v=1792873625",
-        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2F95cfb298-44a.png\/raw?ref=main"
-      ],
-      "packageName": "ru.yourok.torrserve",
-      "added": 1792873629055
     },
     {
       "id": "4c78c1c0-6ea",
