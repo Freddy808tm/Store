@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1797531566061,
+  "updated": 1797531781670,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -574,6 +574,21 @@
       ],
       "packageName": "me.pnsrc.futuba",
       "added": 1797245918720
+    },
+    {
+      "id": "356393fd-446",
+      "name": "Silo",
+      "description": "",
+      "category": "tools",
+      "source": "github",
+      "repo": "https:\/\/github.com\/YouROK\/TorrServe",
+      "urls": [],
+      "icons": [
+        "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/icons\/356393fd-446.png?v=1797531777",
+        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2F356393fd-446.png\/raw?ref=main&v=1797531777"
+      ],
+      "packageName": "ru.yourok.torrserve.silo",
+      "added": 1797531781670
     }
   ]
 }
