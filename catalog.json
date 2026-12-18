@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "AlienMarket",
-  "updated": 1797531781670,
+  "updated": 1797623880785,
   "mirrors": [
     "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/catalog.json",
     "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/catalog.json\/raw?ref=main",
@@ -441,25 +441,6 @@
       "platforms": [
         "android"
       ]
-    },
-    {
-      "id": "0b607076-435",
-      "name": "ALPAC",
-      "description": "",
-      "category": "cinema",
-      "source": "yandex",
-      "repo": "https:\/\/disk.yandex.ru\/d\/uk7Teb4VqnBf0A",
-      "assetFilter": "1.13",
-      "urls": [],
-      "icons": [
-        "https:\/\/raw.githubusercontent.com\/Freddy808tm\/Store\/main\/icons\/0b607076-435.png?v=1796592175",
-        "https:\/\/gitlab.com\/api\/v4\/projects\/Rezident.023%2Fmarket\/repository\/files\/icons%2F0b607076-435.png\/raw?ref=main&v=1796592175"
-      ],
-      "packageName": "cc.alcopa.tv",
-      "versionName": "1.1.13",
-      "versionCode": 218,
-      "size": 18271876,
-      "added": 1793108219821
     },
     {
       "id": "6834bf15-fc4",
